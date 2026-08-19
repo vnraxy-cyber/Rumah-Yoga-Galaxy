@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jadwal — Rumah Yoga Galaxy</title>
+<meta name="description" content="Lihat jadwal kelas mingguan Rumah Yoga Galaxy dari Senin hingga Minggu.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 44C24 44 10 36 10 22C10 14 16 8 24 8C32 8 38 14 38 22C38 36 24 44 24 44Z' fill='none' stroke='%235C7044' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M24 44C24 44 10 36 10 22C10 14 16 8 24 8C32 8 38 14 38 22C38 36 24 44 24 44Z" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M24 8C24 8 24 22 24 44" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M24 16C20 16 16 19 16 24C20 24 24 21 24 16Z" fill="currentColor" opacity="0.9"/>
+          <path d="M24 16C28 16 32 19 32 24C28 24 24 21 24 16Z" fill="currentColor" opacity="0.6"/>
+          <path d="M24 26C20 26 15 29 15 35C20 35 24 31 24 26Z" fill="currentColor" opacity="0.9"/>
+          <path d="M24 26C28 26 33 29 33 35C28 35 24 31 24 26Z" fill="currentColor" opacity="0.6"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-main">RUMAH YOGA</span>
+          <span class="brand-sub">GALAXY</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" data-page="index.html">Beranda</a>
+        <a href="tentang.html" data-page="tentang.html">Tentang Kami</a>
+        <a href="kelas.html" data-page="kelas.html">Kelas</a>
+        <a href="jadwal.html" data-page="jadwal.html">Jadwal</a>
+        <a href="harga.html" data-page="harga.html">Harga</a>
+        <a href="blog.html" data-page="blog.html">Blog</a>
+        <a href="kontak.html" data-page="kontak.html">Kontak</a>
+        <a href="#" class="btn btn-primary nav-cta-mobile" data-open-trial>Coba Kelas Gratis</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-primary" data-open-trial>Coba Kelas Gratis</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Beranda</a> / <span>Jadwal</span></div>
+        <span class="eyebrow">Jadwal Kelas</span>
+        <h1>Jadwal Kelas Mingguan</h1>
+        <p>Pilih hari dan jam yang paling cocok dengan rutinitasmu.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="schedule-tabs reveal" role="tablist" aria-label="Pilih hari">
+          <button class="schedule-tab active" data-day-target="senin">Senin</button>
+          <button class="schedule-tab" data-day-target="selasa">Selasa</button>
+          <button class="schedule-tab" data-day-target="rabu">Rabu</button>
+          <button class="schedule-tab" data-day-target="kamis">Kamis</button>
+          <button class="schedule-tab" data-day-target="jumat">Jumat</button>
+          <button class="schedule-tab" data-day-target="sabtu">Sabtu</button>
+          <button class="schedule-tab" data-day-target="minggu">Minggu</button>
+        </div>
+
+        <!-- SENIN -->
+        <div data-day="senin" class="reveal">
+          <table class="schedule-table">
+            <thead><tr><th>Jam</th><th>Kelas</th><th>Instruktur</th><th>Level</th><th>Kapasitas</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>07.00</td><td>Hatha Yoga</td><td>Anindya Putri</td><td>Beginner</td><td>12 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>09.00</td><td>Vinyasa Flow</td><td>Anindya Putri</td><td>Intermediate</td><td>10 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>16.00</td><td>Yoga for Back Care</td><td>Sekar Ayuningtyas</td><td>Therapeutic</td><td>8 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>18.00</td><td>Power Yoga</td><td>Raka Pramudya</td><td>Advanced</td><td>10 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>19.30</td><td>Yin Yoga</td><td>Sekar Ayuningtyas</td><td>Relaxation</td><td>12 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+            </tbody>
+          </table>
+          <div class="schedule-list">
+            <div class="schedule-card"><span class="time">07.00</span><div class="info"><h4>Hatha Yoga</h4><p>Anindya Putri • Beginner • 12 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">09.00</span><div class="info"><h4>Vinyasa Flow</h4><p>Anindya Putri • Intermediate • 10 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">16.00</span><div class="info"><h4>Yoga for Back Care</h4><p>Sekar Ayuningtyas • Therapeutic • 8 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">18.00</span><div class="info"><h4>Power Yoga</h4><p>Raka Pramudya • Advanced • 10 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">19.30</span><div class="info"><h4>Yin Yoga</h4><p>Sekar Ayuningtyas • Relaxation • 12 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+          </div>
+        </div>
+
+        <!-- SELASA -->
+        <div data-day="selasa" class="reveal" style="display:none;">
+          <table class="schedule-table">
+            <thead><tr><th>Jam</th><th>Kelas</th><th>Instruktur</th><th>Level</th><th>Kapasitas</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>07.00</td><td>Meditation</td><td>Nadia Kirana</td><td>Relaxation</td><td>14 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>09.00</td><td>Prenatal Yoga</td><td>Nadia Kirana</td><td>Therapeutic</td><td>8 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>17.00</td><td>Vinyasa Flow</td><td>Anindya Putri</td><td>Intermediate</td><td>10 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>19.00</td><td>Relax &amp; Restore</td><td>Sekar Ayuningtyas</td><td>Relaxation</td><td>12 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+            </tbody>
+          </table>
+          <div class="schedule-list">
+            <div class="schedule-card"><span class="time">07.00</span><div class="info"><h4>Meditation</h4><p>Nadia Kirana • Relaxation • 14 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">09.00</span><div class="info"><h4>Prenatal Yoga</h4><p>Nadia Kirana • Therapeutic • 8 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">17.00</span><div class="info"><h4>Vinyasa Flow</h4><p>Anindya Putri • Intermediate • 10 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">19.00</span><div class="info"><h4>Relax &amp; Restore</h4><p>Sekar Ayuningtyas • Relaxation • 12 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+          </div>
+        </div>
+
+        <!-- RABU -->
+        <div data-day="rabu" class="reveal" style="display:none;">
+          <table class="schedule-table">
+            <thead><tr><th>Jam</th><th>Kelas</th><th>Instruktur</th><th>Level</th><th>Kapasitas</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>07.00</td><td>Hatha Yoga</td><td>Anindya Putri</td><td>Beginner</td><td>12 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>16.00</td><td>Yin Yoga</td><td>Sekar Ayuningtyas</td><td>Relaxation</td><td>12 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>18.00</td><td>Power Yoga</td><td>Raka Pramudya</td><td>Advanced</td><td>10 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>19.30</td><td>Yoga for Back Care</td><td>Sekar Ayuningtyas</td><td>Therapeutic</td><td>8 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+            </tbody>
+          </table>
+          <div class="schedule-list">
+            <div class="schedule-card"><span class="time">07.00</span><div class="info"><h4>Hatha Yoga</h4><p>Anindya Putri • Beginner • 12 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">16.00</span><div class="info"><h4>Yin Yoga</h4><p>Sekar Ayuningtyas • Relaxation • 12 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">18.00</span><div class="info"><h4>Power Yoga</h4><p>Raka Pramudya • Advanced • 10 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">19.30</span><div class="info"><h4>Yoga for Back Care</h4><p>Sekar Ayuningtyas • Therapeutic • 8 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+          </div>
+        </div>
+
+        <!-- KAMIS -->
+        <div data-day="kamis" class="reveal" style="display:none;">
+          <table class="schedule-table">
+            <thead><tr><th>Jam</th><th>Kelas</th><th>Instruktur</th><th>Level</th><th>Kapasitas</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>07.00</td><td>Meditation</td><td>Nadia Kirana</td><td>Relaxation</td><td>14 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>09.00</td><td>Vinyasa Flow</td><td>Anindya Putri</td><td>Intermediate</td><td>10 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>17.00</td><td>Prenatal Yoga</td><td>Nadia Kirana</td><td>Therapeutic</td><td>8 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>19.00</td><td>Relax &amp; Restore</td><td>Sekar Ayuningtyas</td><td>Relaxation</td><td>12 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+            </tbody>
+          </table>
+          <div class="schedule-list">
+            <div class="schedule-card"><span class="time">07.00</span><div class="info"><h4>Meditation</h4><p>Nadia Kirana • Relaxation • 14 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">09.00</span><div class="info"><h4>Vinyasa Flow</h4><p>Anindya Putri • Intermediate • 10 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">17.00</span><div class="info"><h4>Prenatal Yoga</h4><p>Nadia Kirana • Therapeutic • 8 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">19.00</span><div class="info"><h4>Relax &amp; Restore</h4><p>Sekar Ayuningtyas • Relaxation • 12 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+          </div>
+        </div>
+
+        <!-- JUMAT -->
+        <div data-day="jumat" class="reveal" style="display:none;">
+          <table class="schedule-table">
+            <thead><tr><th>Jam</th><th>Kelas</th><th>Instruktur</th><th>Level</th><th>Kapasitas</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>07.00</td><td>Hatha Yoga</td><td>Anindya Putri</td><td>Beginner</td><td>12 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>16.00</td><td>Power Yoga</td><td>Raka Pramudya</td><td>Advanced</td><td>10 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>18.00</td><td>Yin Yoga</td><td>Sekar Ayuningtyas</td><td>Relaxation</td><td>12 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>19.30</td><td>Vinyasa Flow</td><td>Anindya Putri</td><td>Intermediate</td><td>10 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+            </tbody>
+          </table>
+          <div class="schedule-list">
+            <div class="schedule-card"><span class="time">07.00</span><div class="info"><h4>Hatha Yoga</h4><p>Anindya Putri • Beginner • 12 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">16.00</span><div class="info"><h4>Power Yoga</h4><p>Raka Pramudya • Advanced • 10 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">18.00</span><div class="info"><h4>Yin Yoga</h4><p>Sekar Ayuningtyas • Relaxation • 12 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">19.30</span><div class="info"><h4>Vinyasa Flow</h4><p>Anindya Putri • Intermediate • 10 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+          </div>
+        </div>
+
+        <!-- SABTU -->
+        <div data-day="sabtu" class="reveal" style="display:none;">
+          <table class="schedule-table">
+            <thead><tr><th>Jam</th><th>Kelas</th><th>Instruktur</th><th>Level</th><th>Kapasitas</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>08.00</td><td>Vinyasa Flow</td><td>Anindya Putri</td><td>Intermediate</td><td>14 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>10.00</td><td>Yoga for Back Care</td><td>Sekar Ayuningtyas</td><td>Therapeutic</td><td>10 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>16.00</td><td>Meditation</td><td>Nadia Kirana</td><td>Relaxation</td><td>14 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>18.00</td><td>Power Yoga</td><td>Raka Pramudya</td><td>Advanced</td><td>10 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+            </tbody>
+          </table>
+          <div class="schedule-list">
+            <div class="schedule-card"><span class="time">08.00</span><div class="info"><h4>Vinyasa Flow</h4><p>Anindya Putri • Intermediate • 14 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">10.00</span><div class="info"><h4>Yoga for Back Care</h4><p>Sekar Ayuningtyas • Therapeutic • 10 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">16.00</span><div class="info"><h4>Meditation</h4><p>Nadia Kirana • Relaxation • 14 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">18.00</span><div class="info"><h4>Power Yoga</h4><p>Raka Pramudya • Advanced • 10 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+          </div>
+        </div>
+
+        <!-- MINGGU -->
+        <div data-day="minggu" class="reveal" style="display:none;">
+          <table class="schedule-table">
+            <thead><tr><th>Jam</th><th>Kelas</th><th>Instruktur</th><th>Level</th><th>Kapasitas</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>08.00</td><td>Hatha Yoga</td><td>Anindya Putri</td><td>Beginner</td><td>14 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>10.00</td><td>Prenatal Yoga</td><td>Nadia Kirana</td><td>Therapeutic</td><td>8 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>16.00</td><td>Yin Yoga</td><td>Sekar Ayuningtyas</td><td>Relaxation</td><td>12 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+              <tr><td>18.00</td><td>Relax &amp; Restore</td><td>Sekar Ayuningtyas</td><td>Relaxation</td><td>12 slot</td><td><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></td></tr>
+            </tbody>
+          </table>
+          <div class="schedule-list">
+            <div class="schedule-card"><span class="time">08.00</span><div class="info"><h4>Hatha Yoga</h4><p>Anindya Putri • Beginner • 14 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">10.00</span><div class="info"><h4>Prenatal Yoga</h4><p>Nadia Kirana • Therapeutic • 8 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">16.00</span><div class="info"><h4>Yin Yoga</h4><p>Sekar Ayuningtyas • Relaxation • 12 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+            <div class="schedule-card"><span class="time">18.00</span><div class="info"><h4>Relax &amp; Restore</h4><p>Sekar Ayuningtyas • Relaxation • 12 slot</p></div><a href="#" class="btn btn-sm btn-outline" data-open-trial>Daftar</a></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M24 44C24 44 10 36 10 22C10 14 16 8 24 8C32 8 38 14 38 22C38 36 24 44 24 44Z" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M24 8C24 8 24 22 24 44" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M24 16C20 16 16 19 16 24C20 24 24 21 24 16Z" fill="currentColor" opacity="0.9"/>
+              <path d="M24 16C28 16 32 19 32 24C28 24 24 21 24 16Z" fill="currentColor" opacity="0.6"/>
+              <path d="M24 26C20 26 15 29 15 35C20 35 24 31 24 26Z" fill="currentColor" opacity="0.9"/>
+              <path d="M24 26C28 26 33 29 33 35C28 35 24 31 24 26Z" fill="currentColor" opacity="0.6"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-main">RUMAH YOGA</span>
+              <span class="brand-sub">GALAXY</span>
+            </span>
+          </a>
+          <p>Ruang untuk berlatih, bertumbuh, dan tenang dengan versi terbaik dirimu.</p>
+          <div class="social-row">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 8h-2a2 2 0 0 0-2 2v10M9 13h6"/><path d="M15 3H9a6 6 0 0 0-6 6v6a6 6 0 0 0 6 6h6a6 6 0 0 0 6-6V9a6 6 0 0 0-6-6Z"/></svg></a>
+            <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M16 4c.3 2 1.8 3.6 4 3.9v3a7 7 0 0 1-4-1.3v6.1a5.3 5.3 0 1 1-5.3-5.3c.3 0 .6 0 .9.1v3.1a2.3 2.3 0 1 0 1.6 2.2V4Z"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="6" width="19" height="12" rx="4"/><path d="M11 9.5 15 12l-4 2.5v-5Z" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Menu</h5>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="kelas.html">Kelas</a></li>
+            <li><a href="jadwal.html">Jadwal</a></li>
+            <li><a href="harga.html">Harga</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Informasi</h5>
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="#">Syarat &amp; Ketentuan</a></li>
+            <li><a href="#">Kebijakan Privasi</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Kontak Kami</h5>
+          <ul class="footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s7-6.6 7-12A7 7 0 0 0 5 10c0 5.4 7 12 7 12Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+              <span>Jl. Pulo Sirih Raya, Grand Galaxy City, Jaka Setia, Bekasi Selatan</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h4l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v4a2 2 0 0 1-2 2C9.6 22 2 14.4 2 6a2 2 0 0 1 2-2Z"/></svg>
+              <span>0812-3456-7890</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <span>hello@rumahyogagalaxy.com</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+              <span>Senin - Minggu<br>06.00 - 21.00 WIB</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <svg class="footer-leaf" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M100 190C100 190 20 160 20 90C20 40 60 10 100 10C140 10 180 40 180 90C180 160 100 190 100 190Z" stroke="currentColor" stroke-width="2"/>
+      <path d="M100 10C100 10 100 90 100 190" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M100 40C80 40 60 55 60 80C80 80 100 65 100 40Z" fill="currentColor"/>
+      <path d="M100 40C120 40 140 55 140 80C120 80 100 65 100 40Z" fill="currentColor" opacity=".7"/>
+      <path d="M100 90C80 90 55 105 55 135C80 135 100 115 100 90Z" fill="currentColor"/>
+      <path d="M100 90C120 90 145 105 145 135C120 135 100 115 100 90Z" fill="currentColor" opacity=".7"/>
+    </svg>
+
+    <div class="footer-bottom">
+      <div class="container">
+        &copy; <span id="currentYear">2024</span> Rumah Yoga Galaxy. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="trialModal" role="dialog" aria-modal="true" aria-labelledby="trialModalTitle">
+    <div class="modal-box">
+      <button class="modal-close" data-close-trial aria-label="Tutup">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div id="trialFormWrap">
+        <h3 id="trialModalTitle">Coba Kelas Gratis</h3>
+        <p class="modal-sub">Isi data di bawah ini dan tim kami akan segera menghubungimu.</p>
+        <form id="trialForm" data-live-validate novalidate>
+          <div class="form-group">
+            <label for="trialName">Nama Lengkap</label>
+            <input type="text" id="trialName" name="name" required>
+            <span class="form-error">Nama wajib diisi.</span>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="trialWhatsapp">Nomor WhatsApp</label>
+              <input type="tel" id="trialWhatsapp" name="whatsapp" data-phone required>
+              <span class="form-error">Nomor WhatsApp tidak valid.</span>
+            </div>
+            <div class="form-group">
+              <label for="trialEmail">Email</label>
+              <input type="email" id="trialEmail" name="email" required>
+              <span class="form-error">Email tidak valid.</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="trialClass">Pilih Kelas</label>
+              <select id="trialClass" name="class" required>
+                <option value="">Pilih kelas</option>
+                <option>Hatha Yoga</option>
+                <option>Vinyasa Flow</option>
+                <option>Yin Yoga</option>
+                <option>Yoga for Back Care</option>
+                <option>Relax &amp; Restore</option>
+              </select>
+              <span class="form-error">Silakan pilih kelas.</span>
+            </div>
+            <div class="form-group">
+              <label for="trialDate">Pilih Tanggal</label>
+              <input type="date" id="trialDate" name="date" required>
+              <span class="form-error">Silakan pilih tanggal.</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="trialTime">Pilih Jam</label>
+            <select id="trialTime" name="time" required>
+              <option value="">Pilih jam</option>
+              <option>07.00</option>
+              <option>09.00</option>
+              <option>16.00</option>
+              <option>18.00</option>
+              <option>19.30</option>
+            </select>
+            <span class="form-error">Silakan pilih jam.</span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Daftar Trial Class</button>
+        </form>
+      </div>
+      <div class="modal-success" id="trialSuccess">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.5 2.5L16 9.5"/></svg>
+        <h3>Terima kasih!</h3>
+        <p>Pendaftaran trial class kamu berhasil. Tim Rumah Yoga Galaxy akan segera menghubungimu.</p>
+        <button class="btn btn-outline" data-close-trial>Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="back-to-top" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 7-7 7 7M12 5v16"/></svg>
+  </button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
